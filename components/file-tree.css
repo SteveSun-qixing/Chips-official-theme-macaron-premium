@@ -1,25 +1,29 @@
 .chips-file-tree {
-  background: var(--chips-color-surface);
+  background: var(--chips-file-tree-bg, #fff);
+  font-size: var(--chips-file-tree-font-size, var(--chips-font-size-sm));
   color: var(--chips-color-text);
-  border: 1px solid var(--chips-color-border);
-  border-radius: var(--chips-radius-md);
-  font-family: var(--chips-font-family-base);
-  font-size: var(--chips-font-size-md);
-  transition: all var(--chips-motion-duration-fast) var(--chips-motion-easing-default);
 }
 
-.chips-file-tree:hover {
-  border-color: var(--chips-color-primary);
+.chips-file-tree__node {
+  display: flex;
+  align-items: center;
+  gap: var(--chips-space-2);
+  min-height: var(--chips-file-tree-node-height, 30px);
+  padding: var(--chips-file-tree-node-padding, 0 var(--chips-space-2));
+  border-radius: var(--chips-radius-sm);
 }
 
-.chips-file-tree:focus-visible {
-  outline: 2px solid var(--chips-color-primary);
-  outline-offset: 2px;
+.chips-file-tree__node:hover {
+  background: var(--chips-file-tree-node-bg-hover, var(--chips-palette-neutral-100));
 }
 
-.chips-file-tree--disabled,
-.chips-file-tree[aria-disabled="true"],
-.chips-file-tree:disabled {
-  opacity: 0.6;
-  pointer-events: none;
+.chips-file-tree__node--selected {
+  background: var(--chips-file-tree-node-bg-selected, rgba(59, 130, 246, 0.12));
+  color: var(--chips-file-tree-node-color-selected, var(--chips-color-primary));
+}
+
+.chips-file-tree__icon {
+  width: var(--chips-file-tree-icon-size, 16px);
+  height: var(--chips-file-tree-icon-size, 16px);
+  color: var(--chips-file-tree-icon-color, var(--chips-palette-neutral-500));
 }

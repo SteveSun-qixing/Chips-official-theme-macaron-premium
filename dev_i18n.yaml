@@ -1,9 +1,6 @@
-# 开发阶段词汇表
-# 打包时会自动替换为系统词汇编码
-
 plugin:
-  name: "chips-official-theme-macaron-premium"
-  description: "Macaron premium official theme"
+  chips_official_macaron_premium_theme_name: "薯片官方 马卡龙高级主题"
+  chips_official_macaron_premium_theme_desc: "高明度马卡龙风格主题包，覆盖24组件视觉与状态样式"
 
 common:
   loading: "加载中..."

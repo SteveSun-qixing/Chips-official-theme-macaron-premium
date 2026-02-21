@@ -1,4 +1,51 @@
-:root {
-  --chips-transition-fast: 160ms ease;
-  --chips-transition-normal: 240ms ease;
+.chips-transition-fade {
+  transition: opacity var(--chips-motion-duration-normal) var(--chips-motion-easing-default);
+}
+
+.chips-transition-slide-up,
+.chips-transition-slide-down,
+.chips-transition-scale {
+  transition:
+    transform var(--chips-motion-duration-normal) var(--chips-motion-easing-default),
+    opacity var(--chips-motion-duration-normal) var(--chips-motion-easing-default);
+}
+
+.chips-enter-from,
+.chips-leave-to {
+  opacity: 0;
+}
+
+.chips-enter-to,
+.chips-leave-from {
+  opacity: 1;
+}
+
+.chips-slide-up-enter-from {
+  transform: translateY(12px);
+  opacity: 0;
+}
+
+.chips-slide-up-enter-to {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.chips-slide-down-enter-from {
+  transform: translateY(-12px);
+  opacity: 0;
+}
+
+.chips-slide-down-enter-to {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.chips-scale-enter-from {
+  transform: scale(0.96);
+  opacity: 0;
+}
+
+.chips-scale-enter-to {
+  transform: scale(1);
+  opacity: 1;
 }

@@ -1,25 +1,26 @@
 .chips-card-error {
-  background: var(--chips-color-surface);
-  color: var(--chips-color-text);
-  border: 1px solid var(--chips-color-border);
+  display: grid;
+  gap: var(--chips-space-2);
+  align-content: center;
+  justify-items: center;
+  min-height: 160px;
+  padding: var(--chips-card-error-padding, var(--chips-space-5));
   border-radius: var(--chips-radius-md);
-  font-family: var(--chips-font-family-base);
-  font-size: var(--chips-font-size-md);
-  transition: all var(--chips-motion-duration-fast) var(--chips-motion-easing-default);
+  background: var(--chips-card-error-bg, #fef2f2);
 }
 
-.chips-card-error:hover {
-  border-color: var(--chips-color-primary);
+.chips-card-error__icon {
+  font-size: var(--chips-card-error-icon-size, 24px);
+  color: var(--chips-card-error-icon-color, var(--chips-color-error));
 }
 
-.chips-card-error:focus-visible {
-  outline: 2px solid var(--chips-color-primary);
-  outline-offset: 2px;
+.chips-card-error__message {
+  font-size: var(--chips-card-error-message-font-size, var(--chips-font-size-sm));
+  color: var(--chips-card-error-message-color, #991b1b);
+  text-align: center;
 }
 
-.chips-card-error--disabled,
-.chips-card-error[aria-disabled="true"],
-.chips-card-error:disabled {
-  opacity: 0.6;
-  pointer-events: none;
+.chips-card-error__code {
+  font-size: var(--chips-card-error-code-font-size, var(--chips-font-size-xs));
+  color: var(--chips-card-error-code-color, #b91c1c);
 }

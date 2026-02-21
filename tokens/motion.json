@@ -1,0 +1,17 @@
+{
+  "chips": {
+    "motion": {
+      "easing": {
+        "default": { "value": "cubic-bezier(0.2, 0.86, 0.24, 1)", "type": "cubicBezier" },
+        "in": { "value": "cubic-bezier(0.4, 0, 1, 1)", "type": "cubicBezier" },
+        "out": { "value": "cubic-bezier(0, 0, 0.2, 1)", "type": "cubicBezier" },
+        "in-out": { "value": "cubic-bezier(0.45, 0.05, 0.55, 0.95)", "type": "cubicBezier" }
+      },
+      "duration": {
+        "fast": { "value": "150ms", "type": "duration" },
+        "normal": { "value": "240ms", "type": "duration" },
+        "slow": { "value": "360ms", "type": "duration" }
+      }
+    }
+  }
+}
