@@ -1,0 +1,4 @@
+:root {
+  --chips-transition-fast: 160ms ease;
+  --chips-transition-normal: 240ms ease;
+}

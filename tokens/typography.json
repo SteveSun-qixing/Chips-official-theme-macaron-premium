@@ -1,0 +1,18 @@
+{
+  "chips": {
+    "font": {
+      "family": {
+        "value": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+      },
+      "sizeSm": {
+        "value": "12px"
+      },
+      "sizeMd": {
+        "value": "14px"
+      },
+      "sizeLg": {
+        "value": "16px"
+      }
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "version": "1.0.0",
+  "placeholderMarkers": [
+    "基础样式 - 使用CSS变量引用Token",
+    "添加状态样式",
+    "悬停状态",
+    "焦点状态 - 无障碍支持"
+  ],
+  "components": [
+    {
+      "name": "button",
+      "file": "button.css",
+      "baseSelector": ".chips-button",
+      "requiredSelectors": [
+        ".chips-button:hover",
+        ".chips-button:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "input",
+      "file": "input.css",
+      "baseSelector": ".chips-input",
+      "requiredSelectors": [
+        ".chips-input:hover",
+        ".chips-input:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "textarea",
+      "file": "textarea.css",
+      "baseSelector": ".chips-textarea",
+      "requiredSelectors": [
+        ".chips-textarea:hover",
+        ".chips-textarea:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "checkbox",
+      "file": "checkbox.css",
+      "baseSelector": ".chips-checkbox",
+      "requiredSelectors": [
+        ".chips-checkbox:hover",
+        ".chips-checkbox:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "switch",
+      "file": "switch.css",
+      "baseSelector": ".chips-switch",
+      "requiredSelectors": [
+        ".chips-switch:hover",
+        ".chips-switch:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "radio",
+      "file": "radio.css",
+      "baseSelector": ".chips-radio",
+      "requiredSelectors": [
+        ".chips-radio:hover",
+        ".chips-radio:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "select",
+      "file": "select.css",
+      "baseSelector": ".chips-select",
+      "requiredSelectors": [
+        ".chips-select:hover",
+        ".chips-select:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "dialog",
+      "file": "dialog.css",
+      "baseSelector": ".chips-dialog",
+      "requiredSelectors": [
+        ".chips-dialog:hover",
+        ".chips-dialog:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "tabs",
+      "file": "tabs.css",
+      "baseSelector": ".chips-tabs",
+      "requiredSelectors": [
+        ".chips-tabs:hover",
+        ".chips-tabs:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "dropdown",
+      "file": "dropdown.css",
+      "baseSelector": ".chips-dropdown",
+      "requiredSelectors": [
+        ".chips-dropdown:hover",
+        ".chips-dropdown:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "tooltip",
+      "file": "tooltip.css",
+      "baseSelector": ".chips-tooltip",
+      "requiredSelectors": [
+        ".chips-tooltip:hover",
+        ".chips-tooltip:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "slider",
+      "file": "slider.css",
+      "baseSelector": ".chips-slider",
+      "requiredSelectors": [
+        ".chips-slider:hover",
+        ".chips-slider:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "accordion",
+      "file": "accordion.css",
+      "baseSelector": ".chips-accordion",
+      "requiredSelectors": [
+        ".chips-accordion:hover",
+        ".chips-accordion:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "toast",
+      "file": "toast.css",
+      "baseSelector": ".chips-toast",
+      "requiredSelectors": [
+        ".chips-toast:hover",
+        ".chips-toast:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "card-wrapper",
+      "file": "card-wrapper.css",
+      "baseSelector": ".chips-card-wrapper",
+      "requiredSelectors": [
+        ".chips-card-wrapper:hover",
+        ".chips-card-wrapper:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "card-loading",
+      "file": "card-loading.css",
+      "baseSelector": ".chips-card-loading",
+      "requiredSelectors": [
+        ".chips-card-loading:hover",
+        ".chips-card-loading:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "card-error",
+      "file": "card-error.css",
+      "baseSelector": ".chips-card-error",
+      "requiredSelectors": [
+        ".chips-card-error:hover",
+        ".chips-card-error:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "iframe-host",
+      "file": "iframe-host.css",
+      "baseSelector": ".chips-iframe-host",
+      "requiredSelectors": [
+        ".chips-iframe-host:hover",
+        ".chips-iframe-host:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "cover-frame",
+      "file": "cover-frame.css",
+      "baseSelector": ".chips-cover-frame",
+      "requiredSelectors": [
+        ".chips-cover-frame:hover",
+        ".chips-cover-frame:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "dock",
+      "file": "dock.css",
+      "baseSelector": ".chips-dock",
+      "requiredSelectors": [
+        ".chips-dock:hover",
+        ".chips-dock:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "tool-window",
+      "file": "tool-window.css",
+      "baseSelector": ".chips-tool-window",
+      "requiredSelectors": [
+        ".chips-tool-window:hover",
+        ".chips-tool-window:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "file-tree",
+      "file": "file-tree.css",
+      "baseSelector": ".chips-file-tree",
+      "requiredSelectors": [
+        ".chips-file-tree:hover",
+        ".chips-file-tree:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "tag-input",
+      "file": "tag-input.css",
+      "baseSelector": ".chips-tag-input",
+      "requiredSelectors": [
+        ".chips-tag-input:hover",
+        ".chips-tag-input:focus-visible"
+      ],
+      "minVariableRefs": 4
+    },
+    {
+      "name": "zoom-slider",
+      "file": "zoom-slider.css",
+      "baseSelector": ".chips-zoom-slider",
+      "requiredSelectors": [
+        ".chips-zoom-slider:hover",
+        ".chips-zoom-slider:focus-visible"
+      ],
+      "minVariableRefs": 4
+    }
+  ]
+}

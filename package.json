@@ -1,0 +1,19 @@
+{
+  "name": "chips-official.chips-official-theme-macaron-premium",
+  "version": "1.0.0",
+  "description": "Macaron premium official theme",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "build:tokens": "npx style-dictionary build",
+    "validate": "node scripts/validate.js",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.2",
+    "vitest": "^2.0.3",
+    "style-dictionary": "^4.0.0"
+  }
+}

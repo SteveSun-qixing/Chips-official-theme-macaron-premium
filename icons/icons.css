@@ -1,0 +1,5 @@
+:root {
+  --chips-icon-chevron-down: url('./svg/chevron-down.svg');
+  --chips-icon-check: url('./svg/check.svg');
+  --chips-icon-close: url('./svg/close.svg');
+}

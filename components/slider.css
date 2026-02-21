@@ -1,0 +1,25 @@
+.chips-slider {
+  background: var(--chips-color-surface);
+  color: var(--chips-color-text);
+  border: 1px solid var(--chips-color-border);
+  border-radius: var(--chips-radius-md);
+  font-family: var(--chips-font-family-base);
+  font-size: var(--chips-font-size-md);
+  transition: all var(--chips-motion-duration-fast) var(--chips-motion-easing-default);
+}
+
+.chips-slider:hover {
+  border-color: var(--chips-color-primary);
+}
+
+.chips-slider:focus-visible {
+  outline: 2px solid var(--chips-color-primary);
+  outline-offset: 2px;
+}
+
+.chips-slider--disabled,
+.chips-slider[aria-disabled="true"],
+.chips-slider:disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}

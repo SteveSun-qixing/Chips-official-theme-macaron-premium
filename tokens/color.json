@@ -1,0 +1,21 @@
+{
+  "chips": {
+    "color": {
+      "primary": {
+        "value": "#1d4ed8"
+      },
+      "secondary": {
+        "value": "#7c3aed"
+      },
+      "text": {
+        "value": "#0f172a"
+      },
+      "border": {
+        "value": "#cbd5e1"
+      },
+      "surface": {
+        "value": "#f8fafc"
+      }
+    }
+  }
+}

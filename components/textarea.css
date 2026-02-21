@@ -1,0 +1,25 @@
+.chips-textarea {
+  background: var(--chips-color-surface);
+  color: var(--chips-color-text);
+  border: 1px solid var(--chips-color-border);
+  border-radius: var(--chips-radius-md);
+  font-family: var(--chips-font-family-base);
+  font-size: var(--chips-font-size-md);
+  transition: all var(--chips-motion-duration-fast) var(--chips-motion-easing-default);
+}
+
+.chips-textarea:hover {
+  border-color: var(--chips-color-primary);
+}
+
+.chips-textarea:focus-visible {
+  outline: 2px solid var(--chips-color-primary);
+  outline-offset: 2px;
+}
+
+.chips-textarea--disabled,
+.chips-textarea[aria-disabled="true"],
+.chips-textarea:disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
