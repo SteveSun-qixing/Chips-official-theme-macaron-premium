@@ -27,3 +27,192 @@
 @import './components/file-tree.css';
 @import './components/tag-input.css';
 @import './components/zoom-slider.css';
+
+:root {
+  color-scheme: light;
+
+  --chips-radius-pill: var(--chips-radius-full);
+  --chips-control-blur: 12px;
+
+  --chips-color-background: #fff7fb;
+  --chips-color-surface: #ffffff;
+  --chips-color-surface-elevated: #ffffff;
+  --chips-color-surface-overlay: rgba(255, 255, 255, 0.88);
+  --chips-color-border: rgba(226, 207, 221, 0.82);
+  --chips-color-border-strong: rgba(205, 177, 197, 0.92);
+  --chips-color-text: #432f3d;
+  --chips-color-text-secondary: #6d5965;
+  --chips-color-text-muted: #8d7987;
+  --chips-color-primary: #f062b6;
+  --chips-color-primary-hover: #d94ca1;
+  --chips-color-primary-active: #b43a84;
+  --chips-color-focus-ring: rgba(240, 98, 182, 0.42);
+  --chips-color-highlight: rgba(124, 149, 255, 0.24);
+
+  --chips-button-height-md: 42px;
+  --chips-button-padding-x: var(--chips-space-4);
+  --chips-button-radius: 14px;
+  --chips-button-font-size: var(--chips-font-size-sm);
+  --chips-button-font-weight: var(--chips-font-weight-semibold);
+  --chips-button-bg: linear-gradient(135deg, #ff87cf 0%, #f062b6 55%, #d953a8 100%);
+  --chips-button-bg-hover: linear-gradient(135deg, #ff9ad8 0%, #f870bf 56%, #e05bad 100%);
+  --chips-button-bg-active: linear-gradient(135deg, #ef61b1 0%, #d94ca1 58%, #bd3f8e 100%);
+  --chips-button-text: #fff9fd;
+  --chips-button-border-color: rgba(215, 96, 169, 0.72);
+  --chips-button-border-color-hover: rgba(231, 111, 183, 0.82);
+  --chips-button-shadow: 0 10px 24px rgba(228, 111, 187, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  --chips-button-shadow-hover: 0 14px 28px rgba(228, 111, 187, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.36);
+  --chips-button-shadow-active: 0 8px 16px rgba(202, 79, 155, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  --chips-button-secondary-bg: rgba(255, 241, 250, 0.9);
+  --chips-button-secondary-bg-hover: rgba(255, 232, 246, 0.94);
+  --chips-button-secondary-border: rgba(223, 186, 215, 0.72);
+  --chips-button-secondary-text: #7b4a68;
+  --chips-button-disabled-bg: rgba(244, 224, 236, 0.9);
+  --chips-button-disabled-border: rgba(217, 191, 209, 0.78);
+  --chips-button-disabled-text: #a68b99;
+
+  --chips-input-bg: rgba(255, 255, 255, 0.92);
+  --chips-input-bg-disabled: rgba(252, 244, 248, 0.9);
+  --chips-input-text: #4b3643;
+  --chips-input-text-disabled: #998492;
+  --chips-input-placeholder: #b59baa;
+  --chips-input-border-color: rgba(216, 192, 208, 0.78);
+  --chips-input-border-color-focus: rgba(240, 98, 182, 0.72);
+  --chips-input-shadow-focus: 0 0 0 4px rgba(240, 98, 182, 0.16);
+  --chips-input-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88);
+
+  --chips-textarea-bg: rgba(255, 255, 255, 0.92);
+  --chips-textarea-text: #4b3643;
+  --chips-textarea-placeholder: #b59baa;
+  --chips-textarea-border-color: rgba(216, 192, 208, 0.78);
+  --chips-textarea-border-color-focus: rgba(240, 98, 182, 0.72);
+  --chips-textarea-shadow-focus: 0 0 0 4px rgba(240, 98, 182, 0.16);
+  --chips-textarea-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88);
+
+  --chips-select-bg: rgba(255, 255, 255, 0.94);
+  --chips-select-text: #4b3643;
+  --chips-select-border-color: rgba(216, 192, 208, 0.78);
+  --chips-select-border-color-focus: rgba(240, 98, 182, 0.72);
+  --chips-select-shadow-focus: 0 0 0 4px rgba(240, 98, 182, 0.16);
+  --chips-select-dropdown-bg: rgba(255, 251, 254, 0.98);
+  --chips-select-dropdown-shadow: 0 20px 36px rgba(194, 140, 178, 0.24);
+  --chips-select-option-bg-hover: rgba(246, 180, 222, 0.3);
+  --chips-select-option-bg-selected: rgba(240, 98, 182, 0.18);
+
+  --chips-dropdown-bg: rgba(255, 251, 254, 0.98);
+  --chips-dropdown-item-color: #4b3643;
+  --chips-dropdown-item-bg-hover: rgba(246, 180, 222, 0.3);
+  --chips-dropdown-shadow: 0 20px 36px rgba(194, 140, 178, 0.24);
+
+  --chips-dialog-bg: rgba(255, 250, 254, 0.97);
+  --chips-dialog-backdrop-bg: rgba(125, 90, 115, 0.24);
+  --chips-dialog-shadow: 0 30px 60px rgba(181, 132, 170, 0.34);
+  --chips-dialog-border-color: rgba(223, 186, 215, 0.84);
+
+  --chips-card-wrapper-bg: rgba(255, 255, 255, 0.96);
+  --chips-card-wrapper-border-color: rgba(223, 186, 215, 0.74);
+  --chips-card-wrapper-shadow: 0 16px 34px rgba(196, 150, 188, 0.24);
+  --chips-card-loading-bg: linear-gradient(160deg, #fff9fc 0%, #ffeef7 100%);
+  --chips-card-loading-text-color: #9b7c8f;
+  --chips-card-loading-spinner-color: #f062b6;
+  --chips-card-error-bg: linear-gradient(160deg, #fff4f7 0%, #ffe9ef 100%);
+  --chips-card-error-message-color: #9f405f;
+  --chips-card-error-code-color: #be4f73;
+
+  --chips-accordion-header-bg: rgba(255, 252, 254, 0.92);
+  --chips-accordion-header-bg-hover: rgba(248, 196, 228, 0.32);
+  --chips-accordion-content-bg: rgba(255, 248, 252, 0.95);
+  --chips-accordion-border-color: rgba(223, 186, 215, 0.78);
+
+  --chips-tabs-border-color: rgba(223, 186, 215, 0.78);
+  --chips-tabs-list-bg: rgba(255, 247, 252, 0.9);
+  --chips-tab-bg-hover: rgba(246, 180, 222, 0.28);
+  --chips-tab-bg-active: rgba(240, 98, 182, 0.18);
+  --chips-tab-color: #7f6675;
+  --chips-tab-color-active: #5f3f52;
+  --chips-tab-border-color-active: #f062b6;
+  --chips-tab-panel-bg: rgba(255, 253, 255, 0.94);
+
+  --chips-toast-shadow: 0 16px 30px rgba(195, 143, 180, 0.26);
+  --chips-toast-info-bg: #f2f4ff;
+  --chips-toast-info-border: #cdd6ff;
+  --chips-toast-info-text: #4c57a6;
+  --chips-toast-success-bg: #eefdf6;
+  --chips-toast-success-border: #b8f0d8;
+  --chips-toast-success-text: #1e7454;
+  --chips-toast-warning-bg: #fff8ee;
+  --chips-toast-warning-border: #ffd8a9;
+  --chips-toast-warning-text: #9f631d;
+  --chips-toast-error-bg: #fff1f5;
+  --chips-toast-error-border: #ffbfd0;
+  --chips-toast-error-text: #9d3b5c;
+
+  --chips-file-tree-bg: rgba(255, 255, 255, 0.92);
+  --chips-file-tree-node-bg-hover: rgba(246, 180, 222, 0.24);
+  --chips-file-tree-node-bg-selected: rgba(240, 98, 182, 0.18);
+  --chips-file-tree-node-color-selected: #ad3f75;
+
+  --chips-tag-input-bg: rgba(255, 255, 255, 0.94);
+  --chips-tag-input-border-color: rgba(223, 186, 215, 0.78);
+  --chips-tag-input-border-color-focus: rgba(240, 98, 182, 0.72);
+  --chips-tag-bg: rgba(244, 176, 221, 0.36);
+  --chips-tag-color: #6b445a;
+  --chips-tag-remove-bg-hover: rgba(255, 192, 215, 0.68);
+
+  --chips-tooltip-bg: rgba(76, 57, 70, 0.94);
+  --chips-tooltip-text: #fff6fb;
+  --chips-tooltip-shadow: 0 10px 24px rgba(115, 78, 101, 0.34);
+
+  --chips-tool-window-bg: rgba(255, 252, 254, 0.95);
+  --chips-tool-window-header-bg: rgba(255, 246, 252, 0.95);
+  --chips-tool-window-header-border-color: rgba(223, 186, 215, 0.84);
+  --chips-tool-window-title-color: #5f4455;
+  --chips-tool-window-shadow: 0 18px 40px rgba(191, 141, 180, 0.28);
+
+  --chips-iframe-host-bg: rgba(255, 252, 254, 0.95);
+  --chips-iframe-host-border-color: rgba(223, 186, 215, 0.76);
+  --chips-cover-frame-bg: rgba(255, 246, 252, 0.9);
+  --chips-cover-frame-placeholder-bg: rgba(246, 229, 239, 0.94);
+  --chips-cover-frame-placeholder-color: #8a6e7f;
+
+  --chips-dock-bg: rgba(255, 245, 252, 0.84);
+  --chips-dock-shadow: 0 16px 30px rgba(194, 140, 178, 0.26);
+  --chips-dock-item-bg-hover: rgba(246, 180, 222, 0.38);
+  --chips-dock-item-bg-active: rgba(124, 149, 255, 0.24);
+
+  --chips-radio-bg: rgba(255, 255, 255, 0.94);
+  --chips-radio-border-color: rgba(218, 193, 210, 0.84);
+  --chips-radio-bg-checked: #f062b6;
+  --chips-radio-dot-color: #fff9fd;
+
+  --chips-checkbox-bg: rgba(255, 255, 255, 0.94);
+  --chips-checkbox-border-color: rgba(218, 193, 210, 0.84);
+  --chips-checkbox-bg-checked: #f062b6;
+  --chips-checkbox-checkmark-color: #fff9fd;
+
+  --chips-switch-track-bg: rgba(231, 214, 225, 0.92);
+  --chips-switch-track-bg-checked: #f062b6;
+  --chips-switch-thumb-bg: #ffffff;
+  --chips-switch-thumb-shadow: 0 3px 8px rgba(173, 120, 160, 0.3);
+
+  --chips-slider-track-bg: rgba(231, 214, 225, 0.96);
+  --chips-slider-range-bg: linear-gradient(90deg, #f062b6 0%, #7c95ff 100%);
+  --chips-slider-thumb-bg: #ffffff;
+  --chips-slider-thumb-border: 2px solid rgba(240, 98, 182, 0.7);
+  --chips-slider-thumb-shadow: 0 4px 12px rgba(173, 120, 160, 0.3);
+  --chips-slider-thumb-shadow-focus: 0 0 0 4px rgba(240, 98, 182, 0.24);
+
+  --chips-zoom-slider-button-bg: rgba(255, 241, 249, 0.92);
+  --chips-zoom-slider-button-bg-hover: rgba(248, 224, 238, 0.96);
+  --chips-zoom-slider-button-color: #664f5c;
+  --chips-zoom-slider-value-color: #7c6170;
+}
+
+:where(body, .chips-app, [data-chips-app]) {
+  font-family: var(--chips-font-family-base);
+  color: var(--chips-color-text);
+  background:
+    radial-gradient(circle at 8% -8%, rgba(240, 98, 182, 0.2) 0%, rgba(240, 98, 182, 0) 42%),
+    radial-gradient(circle at 88% -14%, rgba(124, 149, 255, 0.2) 0%, rgba(124, 149, 255, 0) 44%),
+    linear-gradient(180deg, #fff9fc 0%, #fff3f9 100%);
+}

@@ -1,17 +1,27 @@
-schemaVersion: 1.0.0
-id: chips-official.chips-official-theme-macaron-premium
-name: i18n.plugin.chips_official_chips_official_theme_macaron_premium_name
-version: 1.0.0
-type: theme
-publisher: chips-official
-description: Macaron premium official theme
-icon: assets/icon.png
+schemaVersion: "1.0.0"
+id: "chips-official.macaron-premium-theme"
+name: "i18n.plugin.chips_official_macaron_premium_theme_name"
+version: "1.0.0"
+type: "theme"
+publisher: "chips-official"
+description: "i18n.plugin.chips_official_macaron_premium_theme_desc"
+icon: "assets/icon.png"
 permissions: []
-compatibility:
-  host: ^1.0.0
+
 entry:
-  tokens: tokens/global.css
-  themeCss: theme.css
+  tokens: "tokens/global.css"
+  themeCss: "theme.css"
+
 theme:
-  tokensVersion: 1.0.0
+  tokensVersion: "1.0.0"
   darkMode: false
+  inherits: "chips-official.default-theme"
+
+locales:
+  default: "zh-CN"
+  supported:
+    - "zh-CN"
+    - "en-US"
+
+compatibility:
+  host: ">=1.0.0"

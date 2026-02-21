@@ -1,14 +1,23 @@
 {
-  "name": "chips-official.chips-official-theme-macaron-premium",
+  "name": "@chips/theme-macaron-premium",
   "version": "1.0.0",
-  "description": "Macaron premium official theme",
+  "description": "Official macaron premium theme for Chips ecosystem",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.js",
     "build:tokens": "npx style-dictionary build",
     "validate": "node scripts/validate.js",
+    "test:watch": "vitest",
     "test": "vitest run"
   },
+  "keywords": [
+    "chips",
+    "theme",
+    "macaron",
+    "premium",
+    "plugin"
+  ],
+  "license": "MIT",
   "devDependencies": {
     "@types/node": "^20.14.10",
     "typescript": "^5.5.3",

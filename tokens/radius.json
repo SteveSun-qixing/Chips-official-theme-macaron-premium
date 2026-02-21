@@ -1,0 +1,12 @@
+{
+  "chips": {
+    "radius": {
+      "none": { "value": "0", "type": "borderRadius" },
+      "sm": { "value": "10px", "type": "borderRadius" },
+      "md": { "value": "14px", "type": "borderRadius" },
+      "lg": { "value": "18px", "type": "borderRadius" },
+      "xl": { "value": "24px", "type": "borderRadius" },
+      "full": { "value": "9999px", "type": "borderRadius" }
+    }
+  }
+}
