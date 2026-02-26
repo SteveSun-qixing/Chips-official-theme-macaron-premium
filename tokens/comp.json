@@ -1,0 +1,94 @@
+{
+  "chips": {
+    "comp": {
+      "elevation": {
+        "sm": {
+          "value": "{chips.ref.shadow.sm}",
+          "type": "boxShadow"
+        },
+        "md": {
+          "value": "{chips.ref.shadow.md}",
+          "type": "boxShadow"
+        },
+        "lg": {
+          "value": "{chips.ref.shadow.lg}",
+          "type": "boxShadow"
+        }
+      },
+      "opacity": {
+        "disabled": {
+          "value": "{chips.ref.opacity.disabled}",
+          "type": "opacity"
+        }
+      },
+      "button": {
+        "surface": {
+          "value": "{chips.sys.color.surface}",
+          "type": "color"
+        },
+        "text": {
+          "value": "{chips.sys.color.text-primary}",
+          "type": "color"
+        },
+        "border": {
+          "value": "{chips.sys.color.border-default}",
+          "type": "color"
+        },
+        "radius": {
+          "value": "{chips.layout.radius.md}",
+          "type": "borderRadius"
+        }
+      },
+      "input": {
+        "surface": {
+          "value": "{chips.sys.color.surface}",
+          "type": "color"
+        },
+        "text": {
+          "value": "{chips.sys.color.text-primary}",
+          "type": "color"
+        },
+        "border": {
+          "value": "{chips.sys.color.border-default}",
+          "type": "color"
+        },
+        "radius": {
+          "value": "{chips.layout.radius.md}",
+          "type": "borderRadius"
+        }
+      },
+      "overlay": {
+        "surface": {
+          "value": "rgba(255, 255, 255, 0.88)",
+          "type": "color"
+        },
+        "backdrop": {
+          "value": "rgba(61, 35, 56, 0.36)",
+          "type": "color"
+        }
+      },
+      "icon": {
+        "fill": {
+          "value": "{chips.sys.icon.fill}",
+          "type": "number"
+        },
+        "weight": {
+          "value": "{chips.sys.icon.weight}",
+          "type": "number"
+        },
+        "grade": {
+          "value": "{chips.sys.icon.grade}",
+          "type": "number"
+        },
+        "opticalSize": {
+          "value": "{chips.sys.icon.opticalSize}",
+          "type": "number"
+        },
+        "size": {
+          "value": "{chips.sys.icon.size}",
+          "type": "dimension"
+        }
+      }
+    }
+  }
+}

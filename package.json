@@ -6,9 +6,10 @@
   "scripts": {
     "build": "node scripts/build.js",
     "build:tokens": "npx style-dictionary build",
-    "validate": "node scripts/validate.js",
+    "test": "vitest run",
     "test:watch": "vitest",
-    "test": "vitest run"
+    "test:coverage": "vitest run --coverage",
+    "validate": "node scripts/validate.js"
   },
   "keywords": [
     "chips",
