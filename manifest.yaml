@@ -14,7 +14,6 @@ entry:
 
 theme:
   tokensVersion: "1.0.0"
-  darkMode: false
   inherits: "chips-official.default-theme"
 
 locales:

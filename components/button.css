@@ -1,59 +1,76 @@
+/* Stage04 task04: generated and curated to align with component-library theme contract. */
+
 .chips-button,
-[data-scope="button"][data-part="root"] {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--chips-button-gap, var(--chips-space-2));
-  min-height: var(--chips-button-height-md, 42px);
-  padding: 0 var(--chips-button-padding-x, var(--chips-space-4));
-  border-radius: var(--chips-button-radius, var(--chips-radius-md));
-  border: var(--chips-button-border-width, 1px) solid var(--chips-button-border-color, var(--chips-color-primary));
-  background: var(--chips-button-bg, var(--chips-color-primary));
-  color: var(--chips-button-text, #ffffff);
-  font-family: var(--chips-font-family-base);
-  font-size: var(--chips-button-font-size, var(--chips-font-size-md));
-  font-weight: var(--chips-button-font-weight, var(--chips-font-weight-medium));
-  letter-spacing: var(--chips-button-letter-spacing, 0.01em);
-  box-shadow: var(--chips-button-shadow, var(--chips-shadow-sm));
-  cursor: pointer;
+[data-scope="chips-button"][data-part="root"] {
+  min-height: var(--chips-layout-control-height-md, 40px);
+  padding: var(--chips-layout-space-3, 12px) var(--chips-layout-space-4, 16px);
+  border: var(--chips-layout-border-width-1, 1px) solid var(--chips-sys-color-border-default, #c2ccd8);
+  border-radius: var(--chips-layout-radius-md, 12px);
+  background: var(--chips-sys-color-surface, #ffffff);
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  box-shadow: var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06));
+  font-family: var(--chips-sys-font-family-ui, "Roboto Flex", "Noto Sans SC", system-ui, sans-serif);
+  font-size: var(--chips-sys-font-size-md, 16px);
+  font-weight: var(--chips-sys-font-weight-medium, 500);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
   transition:
-    background var(--chips-motion-duration-fast) var(--chips-motion-easing-default),
-    border-color var(--chips-motion-duration-fast) var(--chips-motion-easing-default),
-    color var(--chips-motion-duration-fast) var(--chips-motion-easing-default),
-    box-shadow var(--chips-motion-duration-fast) var(--chips-motion-easing-default),
-    transform var(--chips-motion-duration-fast) var(--chips-motion-easing-default);
+    background-color var(--chips-motion-duration-fast, 140ms) var(--chips-motion-easing-standard, cubic-bezier(0.2, 0, 0, 1)),
+    border-color var(--chips-motion-duration-fast, 140ms) var(--chips-motion-easing-standard, cubic-bezier(0.2, 0, 0, 1)),
+    box-shadow var(--chips-motion-duration-fast, 140ms) var(--chips-motion-easing-standard, cubic-bezier(0.2, 0, 0, 1));
 }
 
-.chips-button:hover,
-[data-scope="button"][data-part="root"]:hover {
-  background: var(--chips-button-bg-hover, var(--chips-color-primary-hover));
-  border-color: var(--chips-button-border-color-hover, var(--chips-color-primary-hover));
-  box-shadow: var(--chips-button-shadow-hover, var(--chips-shadow-md));
-  transform: translateY(var(--chips-button-hover-offset, 0));
+.chips-button,
+[data-scope="chips-button"][data-part="root"]:hover {
+  background: var(--chips-sys-color-surface-muted, #f8f9fb);
+  border-color: var(--chips-sys-color-border-strong, #97a4b5);
+  box-shadow: var(--chips-comp-elevation-md, 0 10px 30px rgba(15, 23, 42, 0.08));
 }
 
-.chips-button:active,
-[data-scope="button"][data-part="root"]:active {
-  background: var(--chips-button-bg-active, var(--chips-color-primary-active));
-  box-shadow: var(--chips-button-shadow-active, var(--chips-shadow-sm));
-  transform: translateY(var(--chips-button-active-offset, 0)) scale(var(--chips-button-active-scale, 0.99));
+.chips-button,
+[data-scope="chips-button"][data-part="root"]:active {
+  background: var(--chips-sys-color-state-active, rgba(95, 115, 143, 0.14));
+  transform: translateY(1px);
 }
 
-.chips-button:focus-visible,
-[data-scope="button"][data-part="root"]:focus-visible {
+.chips-button,
+[data-scope="chips-button"][data-part="root"]:focus-visible {
   outline: none;
+  border-color: var(--chips-sys-color-border-focus, #5f738f);
   box-shadow:
-    0 0 0 var(--chips-focus-ring-width, 3px) var(--chips-color-focus-ring, var(--chips-color-primary)),
-    var(--chips-button-shadow, var(--chips-shadow-sm));
+    0 0 0 var(--chips-layout-border-width-3, 3px) var(--chips-sys-color-state-focus, rgba(95, 115, 143, 0.2)),
+    var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06));
 }
 
 .chips-button:disabled,
-[data-scope="button"][data-part="root"]:disabled {
-  background: var(--chips-button-disabled-bg, var(--chips-palette-neutral-200));
-  border-color: var(--chips-button-disabled-border, var(--chips-palette-neutral-300));
-  color: var(--chips-button-disabled-text, var(--chips-palette-neutral-500));
-  box-shadow: none;
+[data-scope="chips-button"][data-part="root"]:disabled,
+.chips-button[data-disabled="true"],
+[data-scope="chips-button"][data-part="root"][data-disabled="true"],
+.chips-button[aria-disabled="true"],
+[data-scope="chips-button"][data-part="root"][aria-disabled="true"] {
+  opacity: var(--chips-comp-opacity-disabled, 0.56);
   cursor: not-allowed;
-  opacity: var(--chips-button-disabled-opacity, 0.62);
-  transform: none;
+  box-shadow: none;
+  background: var(--chips-sys-color-state-disabled, #eef1f5);
+}
+
+[data-scope="chips-button"][data-part="root"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+.chips-button {
+  border-color: var(--chips-comp-button-border, var(--chips-sys-color-border-default, #c2ccd8));
+  background: var(--chips-comp-button-surface, var(--chips-sys-color-surface, #ffffff));
+  color: var(--chips-comp-button-text, var(--chips-sys-color-text-primary, #222c3c));
+  border-radius: var(--chips-comp-button-radius, var(--chips-layout-radius-md, 12px));
+  box-shadow: var(--chips-comp-button-elevation, var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06)));
+}
+
+[data-scope="chips-button"][data-part="root"] {
+  border-color: var(--chips-comp-button-border, var(--chips-sys-color-border-default, #c2ccd8));
+  background: var(--chips-comp-button-surface, var(--chips-sys-color-surface, #ffffff));
+  color: var(--chips-comp-button-text, var(--chips-sys-color-text-primary, #222c3c));
+  border-radius: var(--chips-comp-button-radius, var(--chips-layout-radius-md, 12px));
+  box-shadow: var(--chips-comp-button-elevation, var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06)));
 }

@@ -1,32 +1,104 @@
+/* Stage04 task04: generated and curated to align with component-library theme contract. */
+
+.chips-tooltip,
+[data-scope="chips-tooltip"][data-part="root"] {
+  min-height: var(--chips-layout-control-height-md, 40px);
+  padding: var(--chips-layout-space-3, 12px) var(--chips-layout-space-4, 16px);
+  border: var(--chips-layout-border-width-1, 1px) solid var(--chips-sys-color-border-default, #c2ccd8);
+  border-radius: var(--chips-layout-radius-md, 12px);
+  background: var(--chips-sys-color-surface, #ffffff);
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  box-shadow: var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06));
+  font-family: var(--chips-sys-font-family-ui, "Roboto Flex", "Noto Sans SC", system-ui, sans-serif);
+  font-size: var(--chips-sys-font-size-md, 16px);
+  font-weight: var(--chips-sys-font-weight-medium, 500);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+  transition:
+    background-color var(--chips-motion-duration-fast, 140ms) var(--chips-motion-easing-standard, cubic-bezier(0.2, 0, 0, 1)),
+    border-color var(--chips-motion-duration-fast, 140ms) var(--chips-motion-easing-standard, cubic-bezier(0.2, 0, 0, 1)),
+    box-shadow var(--chips-motion-duration-fast, 140ms) var(--chips-motion-easing-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+.chips-tooltip,
+[data-scope="chips-tooltip"][data-part="root"]:hover {
+  background: var(--chips-sys-color-surface-muted, #f8f9fb);
+  border-color: var(--chips-sys-color-border-strong, #97a4b5);
+  box-shadow: var(--chips-comp-elevation-md, 0 10px 30px rgba(15, 23, 42, 0.08));
+}
+
+.chips-tooltip,
+[data-scope="chips-tooltip"][data-part="root"]:active {
+  background: var(--chips-sys-color-state-active, rgba(95, 115, 143, 0.14));
+  transform: translateY(1px);
+}
+
+.chips-tooltip,
+[data-scope="chips-tooltip"][data-part="root"]:focus-visible {
+  outline: none;
+  border-color: var(--chips-sys-color-border-focus, #5f738f);
+  box-shadow:
+    0 0 0 var(--chips-layout-border-width-3, 3px) var(--chips-sys-color-state-focus, rgba(95, 115, 143, 0.2)),
+    var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06));
+}
+
+.chips-tooltip:disabled,
+[data-scope="chips-tooltip"][data-part="root"]:disabled,
+.chips-tooltip[data-disabled="true"],
+[data-scope="chips-tooltip"][data-part="root"][data-disabled="true"],
+.chips-tooltip[aria-disabled="true"],
+[data-scope="chips-tooltip"][data-part="root"][aria-disabled="true"] {
+  opacity: var(--chips-comp-opacity-disabled, 0.56);
+  cursor: not-allowed;
+  box-shadow: none;
+  background: var(--chips-sys-color-state-disabled, #eef1f5);
+}
+
+[data-scope="chips-tooltip"] [data-part="content"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+[data-scope="chips-tooltip"][data-part="root"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+[data-scope="chips-tooltip"] [data-part="trigger"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
 .chips-tooltip {
-  position: relative;
-  display: inline-flex;
-  max-width: var(--chips-tooltip-max-width, 240px);
-  padding: var(--chips-tooltip-padding, var(--chips-space-2) var(--chips-space-3));
-  border-radius: var(--chips-tooltip-border-radius, var(--chips-radius-sm));
-  background: var(--chips-tooltip-bg, rgba(15, 23, 42, 0.92));
-  color: var(--chips-tooltip-text, #fff);
-  font-size: var(--chips-tooltip-font-size, var(--chips-font-size-xs));
-  box-shadow: var(--chips-tooltip-shadow, var(--chips-shadow-md));
+  border-color: var(--chips-comp-tooltip-border, var(--chips-sys-color-border-default, #c2ccd8));
+  background: var(--chips-comp-tooltip-surface, var(--chips-sys-color-surface, #ffffff));
+  color: var(--chips-comp-tooltip-text, var(--chips-sys-color-text-primary, #222c3c));
+  border-radius: var(--chips-comp-tooltip-radius, var(--chips-layout-radius-md, 12px));
+  box-shadow: var(--chips-comp-tooltip-elevation, var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06)));
 }
 
-.chips-tooltip::after {
-  content: '';
-  position: absolute;
-  width: var(--chips-tooltip-arrow-size, 8px);
-  height: var(--chips-tooltip-arrow-size, 8px);
-  background: inherit;
-  transform: rotate(45deg);
+[data-scope="chips-tooltip"][data-part="root"] {
+  border-color: var(--chips-comp-tooltip-border, var(--chips-sys-color-border-default, #c2ccd8));
+  background: var(--chips-comp-tooltip-surface, var(--chips-sys-color-surface, #ffffff));
+  color: var(--chips-comp-tooltip-text, var(--chips-sys-color-text-primary, #222c3c));
+  border-radius: var(--chips-comp-tooltip-radius, var(--chips-layout-radius-md, 12px));
+  box-shadow: var(--chips-comp-tooltip-elevation, var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06)));
 }
 
-.chips-tooltip--top::after {
-  left: 50%;
-  bottom: calc(var(--chips-tooltip-arrow-size, 8px) * -0.5);
-  transform: translateX(-50%) rotate(45deg);
+[data-scope="chips-tooltip"] [data-part="content"] {
+  border-color: var(--chips-comp-tooltip-border, var(--chips-sys-color-border-default, #c2ccd8));
+  background: var(--chips-comp-tooltip-surface, var(--chips-sys-color-surface, #ffffff));
+  color: var(--chips-comp-tooltip-text, var(--chips-sys-color-text-primary, #222c3c));
+  border-radius: var(--chips-comp-tooltip-radius, var(--chips-layout-radius-md, 12px));
+  box-shadow: var(--chips-comp-tooltip-elevation, var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06)));
 }
 
-.chips-tooltip--bottom::after {
-  left: 50%;
-  top: calc(var(--chips-tooltip-arrow-size, 8px) * -0.5);
-  transform: translateX(-50%) rotate(45deg);
+[data-scope="chips-tooltip"] [data-part="trigger"] {
+  border-color: var(--chips-comp-tooltip-border, var(--chips-sys-color-border-default, #c2ccd8));
+  background: var(--chips-comp-tooltip-surface, var(--chips-sys-color-surface, #ffffff));
+  color: var(--chips-comp-tooltip-text, var(--chips-sys-color-text-primary, #222c3c));
+  border-radius: var(--chips-comp-tooltip-radius, var(--chips-layout-radius-md, 12px));
+  box-shadow: var(--chips-comp-tooltip-elevation, var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06)));
 }

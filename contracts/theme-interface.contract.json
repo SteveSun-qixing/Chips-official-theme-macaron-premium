@@ -1,6 +1,7 @@
 {
-  "version": "1.1.0",
-  "description": "Macaron Premium theme interface contract (24 components).",
+  "version": "2.2.0",
+  "generatedAt": "2026-02-25",
+  "description": "Theme interface contract frozen for stage04 task01 using themed component exports.",
   "placeholderMarkers": [
     "基础样式 - 使用CSS变量引用Token",
     "添加状态样式",
@@ -9,270 +10,1161 @@
   ],
   "components": [
     {
-      "name": "accordion",
-      "file": "accordion.css",
-      "baseSelector": ".chips-accordion",
+      "name": "chips-attachment-preview",
+      "exportName": "ChipsAttachmentPreview",
+      "sourceFile": "media-content/ChipsAttachmentPreview.tsx",
+      "file": "attachment-preview.css",
+      "interfacePoints": {
+        "scope": "chips-attachment-preview",
+        "classSelectors": [
+          ".chips-attachment-preview",
+          ".chips-attachment-preview-download",
+          ".chips-attachment-preview-open",
+          ".chips-attachment-preview-retry",
+          ".chips-attachment-preview-thumbnail"
+        ],
+        "parts": [
+          "actions",
+          "content",
+          "download",
+          "fallback",
+          "meta",
+          "name",
+          "open",
+          "placeholder",
+          "retry",
+          "root",
+          "summary",
+          "thumbnail"
+        ]
+      },
       "requiredSelectors": [
-        ".chips-accordion",
-        ".chips-accordion__header:hover",
-        ".chips-accordion__item[data-open=\"true\"] .chips-accordion__content"
-      ],
-      "minVariableRefs": 6
-    },
-    {
-      "name": "button",
-      "file": "button.css",
-      "baseSelector": ".chips-button",
-      "requiredSelectors": [
-        ".chips-button",
-        ".chips-button:hover",
-        ".chips-button:focus-visible"
-      ],
-      "minVariableRefs": 10
-    },
-    {
-      "name": "card-error",
-      "file": "card-error.css",
-      "baseSelector": ".chips-card-error",
-      "requiredSelectors": [
-        ".chips-card-error",
-        ".chips-card-error__icon",
-        ".chips-card-error__message"
-      ],
-      "minVariableRefs": 6
-    },
-    {
-      "name": "card-loading",
-      "file": "card-loading.css",
-      "baseSelector": ".chips-card-loading",
-      "requiredSelectors": [
-        ".chips-card-loading",
-        ".chips-card-loading__spinner",
-        "@keyframes chips-card-loading-spin"
-      ],
-      "minVariableRefs": 6
-    },
-    {
-      "name": "card-wrapper",
-      "file": "card-wrapper.css",
-      "baseSelector": ".chips-card-wrapper",
-      "requiredSelectors": [
-        ".chips-card-wrapper",
-        ".chips-card-wrapper__header",
-        ".chips-card-wrapper__body"
-      ],
-      "minVariableRefs": 6
-    },
-    {
-      "name": "checkbox",
-      "file": "checkbox.css",
-      "baseSelector": ".chips-checkbox",
-      "requiredSelectors": [
-        ".chips-checkbox",
-        ".chips-checkbox:hover [data-part=\"control\"]",
-        ".chips-checkbox[aria-checked=\"true\"] [data-part=\"control\"]",
-        ".chips-checkbox:focus-visible"
-      ],
-      "minVariableRefs": 9
-    },
-    {
-      "name": "cover-frame",
-      "file": "cover-frame.css",
-      "baseSelector": ".chips-cover-frame",
-      "requiredSelectors": [
-        ".chips-cover-frame",
-        ".chips-cover-frame__media",
-        ".chips-cover-frame__placeholder"
-      ],
-      "minVariableRefs": 4
-    },
-    {
-      "name": "dialog",
-      "file": "dialog.css",
-      "baseSelector": ".chips-dialog",
-      "requiredSelectors": [
-        "[data-scope=\"dialog\"][data-part=\"backdrop\"]",
-        "[data-scope=\"dialog\"][data-part=\"content\"]",
-        "[data-scope=\"dialog\"] [data-part=\"close\"]:focus-visible"
+        ".chips-attachment-preview",
+        "[data-scope=\"chips-attachment-preview\"][data-part=\"root\"]",
+        "[data-scope=\"chips-attachment-preview\"] [data-part=\"actions\"]",
+        "[data-scope=\"chips-attachment-preview\"] [data-part=\"content\"]"
       ],
       "minVariableRefs": 8
     },
     {
-      "name": "dock",
-      "file": "dock.css",
-      "baseSelector": ".chips-dock",
+      "name": "chips-button",
+      "exportName": "ChipsButton",
+      "sourceFile": "base-interactive/Button.tsx",
+      "file": "button.css",
+      "interfacePoints": {
+        "scope": "chips-button",
+        "classSelectors": [
+          ".chips-button"
+        ],
+        "parts": [
+          "root"
+        ]
+      },
       "requiredSelectors": [
-        ".chips-dock",
-        ".chips-dock__item:hover",
-        ".chips-dock__item--active"
+        ".chips-button",
+        "[data-scope=\"chips-button\"][data-part=\"root\"]"
       ],
-      "minVariableRefs": 6
+      "minVariableRefs": 5
     },
     {
-      "name": "dropdown",
-      "file": "dropdown.css",
-      "baseSelector": ".chips-dropdown",
+      "name": "chips-workbench-card-shell",
+      "exportName": "ChipsCardShell",
+      "sourceFile": "workbench/ChipsCardShell.tsx",
+      "file": "workbench-card-shell.css",
+      "interfacePoints": {
+        "scope": "chips-workbench-card-shell",
+        "classSelectors": [
+          ".chips-workbench-card-shell"
+        ],
+        "parts": [
+          "body",
+          "footer",
+          "header",
+          "root"
+        ]
+      },
       "requiredSelectors": [
-        ".chips-dropdown",
-        ".chips-dropdown__item:hover",
-        ".chips-dropdown__separator"
-      ],
-      "minVariableRefs": 6
-    },
-    {
-      "name": "file-tree",
-      "file": "file-tree.css",
-      "baseSelector": ".chips-file-tree",
-      "requiredSelectors": [
-        ".chips-file-tree",
-        ".chips-file-tree__node:hover",
-        ".chips-file-tree__node--selected"
-      ],
-      "minVariableRefs": 6
-    },
-    {
-      "name": "iframe-host",
-      "file": "iframe-host.css",
-      "baseSelector": ".chips-iframe-host",
-      "requiredSelectors": [
-        ".chips-iframe-host",
-        ".chips-iframe-host iframe"
-      ],
-      "minVariableRefs": 3
-    },
-    {
-      "name": "input",
-      "file": "input.css",
-      "baseSelector": ".chips-input",
-      "requiredSelectors": [
-        ".chips-input",
-        "[data-scope=\"input\"] [data-part=\"control\"]:focus-visible",
-        "[data-scope=\"input\"][data-invalid] [data-part=\"control\"]"
-      ],
-      "minVariableRefs": 10
-    },
-    {
-      "name": "radio",
-      "file": "radio.css",
-      "baseSelector": ".chips-radio",
-      "requiredSelectors": [
-        ".chips-radio",
-        ".chips-radio:hover .chips-radio__control",
-        ".chips-radio[aria-checked=\"true\"] .chips-radio__control",
-        ".chips-radio:focus-visible"
-      ],
-      "minVariableRefs": 9
-    },
-    {
-      "name": "select",
-      "file": "select.css",
-      "baseSelector": ".chips-select",
-      "requiredSelectors": [
-        ".chips-select",
-        ".chips-select__option:hover",
-        ".chips-select__option[data-state=\"checked\"]",
-        "[data-scope=\"select\"] [data-part=\"trigger\"]:focus-visible"
-      ],
-      "minVariableRefs": 10
-    },
-    {
-      "name": "slider",
-      "file": "slider.css",
-      "baseSelector": ".chips-slider",
-      "requiredSelectors": [
-        ".chips-slider",
-        ".chips-slider__thumb:focus-visible"
+        ".chips-workbench-card-shell",
+        "[data-scope=\"chips-workbench-card-shell\"][data-part=\"root\"]",
+        "[data-scope=\"chips-workbench-card-shell\"] [data-part=\"body\"]",
+        "[data-scope=\"chips-workbench-card-shell\"] [data-part=\"footer\"]"
       ],
       "minVariableRefs": 7
     },
     {
-      "name": "switch",
+      "name": "chips-checkbox",
+      "exportName": "ChipsCheckbox",
+      "sourceFile": "base-interactive/Checkbox.tsx",
+      "file": "checkbox.css",
+      "interfacePoints": {
+        "scope": "chips-checkbox",
+        "classSelectors": [
+          ".chips-checkbox"
+        ],
+        "parts": [
+          "control",
+          "indicator",
+          "indicator-icon",
+          "label",
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-checkbox",
+        "[data-scope=\"chips-checkbox\"][data-part=\"root\"]",
+        "[data-scope=\"chips-checkbox\"] [data-part=\"control\"]",
+        "[data-scope=\"chips-checkbox\"] [data-part=\"indicator\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-code-block",
+      "exportName": "ChipsCodeBlock",
+      "sourceFile": "media-content/ChipsCodeBlock.tsx",
+      "file": "code-block.css",
+      "interfacePoints": {
+        "scope": "chips-code-block",
+        "classSelectors": [
+          ".chips-code-block",
+          ".chips-code-block-content",
+          ".chips-code-block-copy",
+          ".chips-code-block-header"
+        ],
+        "parts": [
+          "actions",
+          "code",
+          "content",
+          "copy",
+          "error",
+          "header",
+          "language",
+          "line",
+          "line-number",
+          "line-text",
+          "root",
+          "title"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-code-block",
+        "[data-scope=\"chips-code-block\"][data-part=\"root\"]",
+        "[data-scope=\"chips-code-block\"] [data-part=\"actions\"]",
+        "[data-scope=\"chips-code-block\"] [data-part=\"code\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-command-palette",
+      "exportName": "ChipsCommandPalette",
+      "sourceFile": "data-form/ChipsCommandPalette.tsx",
+      "file": "command-palette.css",
+      "interfacePoints": {
+        "scope": "chips-command-palette",
+        "classSelectors": [
+          ".chips-command-palette"
+        ],
+        "parts": [
+          "empty",
+          "input",
+          "input-wrapper",
+          "item",
+          "list",
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-command-palette",
+        "[data-scope=\"chips-command-palette\"][data-part=\"root\"]",
+        "[data-scope=\"chips-command-palette\"] [data-part=\"empty\"]",
+        "[data-scope=\"chips-command-palette\"] [data-part=\"input\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-data-grid",
+      "exportName": "ChipsDataGrid",
+      "sourceFile": "data-form/ChipsDataGrid.tsx",
+      "file": "data-grid.css",
+      "interfacePoints": {
+        "scope": "chips-data-grid",
+        "classSelectors": [
+          ".chips-data-grid"
+        ],
+        "parts": [
+          "cell",
+          "empty",
+          "header",
+          "header-cell",
+          "header-row",
+          "root",
+          "row",
+          "spacer-bottom",
+          "spacer-top",
+          "viewport"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-data-grid",
+        "[data-scope=\"chips-data-grid\"][data-part=\"root\"]",
+        "[data-scope=\"chips-data-grid\"] [data-part=\"cell\"]",
+        "[data-scope=\"chips-data-grid\"] [data-part=\"empty\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-date-time",
+      "exportName": "ChipsDateTime",
+      "sourceFile": "data-form/ChipsDateTime.tsx",
+      "file": "date-time.css",
+      "interfacePoints": {
+        "scope": "chips-date-time",
+        "classSelectors": [
+          ".chips-date-time"
+        ],
+        "parts": [
+          "control"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-date-time",
+        "[data-scope=\"chips-date-time\"]",
+        "[data-scope=\"chips-date-time\"] [data-part=\"control\"]"
+      ],
+      "minVariableRefs": 5
+    },
+    {
+      "name": "chips-dialog",
+      "exportName": "ChipsDialog",
+      "sourceFile": "base-interactive/Dialog.tsx",
+      "file": "dialog.css",
+      "interfacePoints": {
+        "scope": "chips-dialog",
+        "classSelectors": [
+          ".chips-dialog"
+        ],
+        "parts": [
+          "backdrop",
+          "body",
+          "close",
+          "content",
+          "description",
+          "footer",
+          "positioner",
+          "root",
+          "title",
+          "trigger"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-dialog",
+        "[data-scope=\"chips-dialog\"][data-part=\"root\"]",
+        "[data-scope=\"chips-dialog\"] [data-part=\"backdrop\"]",
+        "[data-scope=\"chips-dialog\"] [data-part=\"body\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-workbench-dock-panel",
+      "exportName": "ChipsDockPanel",
+      "sourceFile": "workbench/ChipsDockPanel.tsx",
+      "file": "workbench-dock-panel.css",
+      "interfacePoints": {
+        "scope": "chips-workbench-dock-panel",
+        "classSelectors": [
+          ".chips-workbench-dock-panel"
+        ],
+        "parts": [
+          "panel",
+          "panel-content",
+          "panel-header",
+          "panel-title",
+          "panel-toggle",
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-workbench-dock-panel",
+        "[data-scope=\"chips-workbench-dock-panel\"][data-part=\"root\"]",
+        "[data-scope=\"chips-workbench-dock-panel\"] [data-part=\"panel\"]",
+        "[data-scope=\"chips-workbench-dock-panel\"] [data-part=\"panel-content\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-empty-state",
+      "exportName": "ChipsEmptyState",
+      "sourceFile": "system-ux/EmptyState.tsx",
+      "file": "empty-state.css",
+      "interfacePoints": {
+        "scope": "chips-empty-state",
+        "classSelectors": [
+          ".chips-empty-state"
+        ],
+        "parts": [
+          "action",
+          "body",
+          "description",
+          "icon",
+          "root",
+          "title"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-empty-state",
+        "[data-scope=\"chips-empty-state\"][data-part=\"root\"]",
+        "[data-scope=\"chips-empty-state\"] [data-part=\"action\"]",
+        "[data-scope=\"chips-empty-state\"] [data-part=\"body\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-error-boundary",
+      "exportName": "ChipsErrorBoundary",
+      "sourceFile": "system-ux/ErrorBoundary.tsx",
+      "file": "error-boundary.css",
+      "interfacePoints": {
+        "scope": "chips-error-boundary",
+        "classSelectors": [
+          ".chips-error-boundary"
+        ],
+        "parts": [
+          "content",
+          "fallback",
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-error-boundary",
+        "[data-scope=\"chips-error-boundary\"][data-part=\"root\"]",
+        "[data-scope=\"chips-error-boundary\"] [data-part=\"content\"]",
+        "[data-scope=\"chips-error-boundary\"] [data-part=\"fallback\"]",
+        "[data-scope=\"chips-error-boundary\"][data-state=\"error\"]"
+      ],
+      "minVariableRefs": 6
+    },
+    {
+      "name": "chips-file-upload",
+      "exportName": "ChipsFileUpload",
+      "sourceFile": "data-form/ChipsFileUpload.tsx",
+      "file": "file-upload.css",
+      "interfacePoints": {
+        "scope": "chips-file-upload",
+        "classSelectors": [
+          ".chips-file-upload"
+        ],
+        "parts": [
+          "dropzone",
+          "input",
+          "root",
+          "status"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-file-upload",
+        "[data-scope=\"chips-file-upload\"][data-part=\"root\"]",
+        "[data-scope=\"chips-file-upload\"] [data-part=\"dropzone\"]",
+        "[data-scope=\"chips-file-upload\"] [data-part=\"input\"]"
+      ],
+      "minVariableRefs": 7
+    },
+    {
+      "name": "chips-form",
+      "exportName": "ChipsForm",
+      "sourceFile": "data-form/ChipsForm.tsx",
+      "file": "form.css",
+      "interfacePoints": {
+        "scope": "chips-form",
+        "classSelectors": [
+          ".chips-form"
+        ],
+        "parts": [
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-form",
+        "[data-scope=\"chips-form\"][data-part=\"root\"]"
+      ],
+      "minVariableRefs": 5
+    },
+    {
+      "name": "chips-form-field",
+      "exportName": "ChipsFormField",
+      "sourceFile": "data-form/ChipsFormField.tsx",
+      "file": "form-field.css",
+      "interfacePoints": {
+        "scope": "chips-form-field",
+        "classSelectors": [
+          ".chips-form-field"
+        ],
+        "parts": [
+          "error",
+          "helper",
+          "label",
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-form-field",
+        "[data-scope=\"chips-form-field\"][data-part=\"root\"]",
+        "[data-scope=\"chips-form-field\"] [data-part=\"error\"]",
+        "[data-scope=\"chips-form-field\"] [data-part=\"helper\"]"
+      ],
+      "minVariableRefs": 7
+    },
+    {
+      "name": "chips-form-group",
+      "exportName": "ChipsFormGroup",
+      "sourceFile": "data-form/ChipsFormGroup.tsx",
+      "file": "form-group.css",
+      "interfacePoints": {
+        "scope": "chips-form-group",
+        "classSelectors": [
+          ".chips-form-group"
+        ],
+        "parts": [
+          "content",
+          "description",
+          "legend",
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-form-group",
+        "[data-scope=\"chips-form-group\"][data-part=\"root\"]",
+        "[data-scope=\"chips-form-group\"] [data-part=\"content\"]",
+        "[data-scope=\"chips-form-group\"] [data-part=\"description\"]"
+      ],
+      "minVariableRefs": 7
+    },
+    {
+      "name": "chips-grid",
+      "exportName": "ChipsGrid",
+      "sourceFile": "primitive/ChipsGrid.tsx",
+      "file": "grid.css",
+      "interfacePoints": {
+        "scope": "chips-grid",
+        "classSelectors": [
+          ".chips-grid"
+        ],
+        "parts": []
+      },
+      "requiredSelectors": [
+        ".chips-grid",
+        "[data-scope=\"chips-grid\"]"
+      ],
+      "minVariableRefs": 5
+    },
+    {
+      "name": "chips-image-viewer-shell",
+      "exportName": "ChipsImageViewerShell",
+      "sourceFile": "media-content/ChipsImageViewerShell.tsx",
+      "file": "image-viewer-shell.css",
+      "interfacePoints": {
+        "scope": "chips-image-viewer-shell",
+        "classSelectors": [
+          ".chips-image-viewer-shell",
+          ".chips-image-viewer-shell-close",
+          ".chips-image-viewer-shell-image",
+          ".chips-image-viewer-shell-retry",
+          ".chips-image-viewer-shell-stage"
+        ],
+        "parts": [
+          "actions",
+          "close",
+          "fallback",
+          "image",
+          "overlay",
+          "placeholder",
+          "retry",
+          "stage"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-image-viewer-shell",
+        "[data-scope=\"chips-image-viewer-shell\"]",
+        "[data-scope=\"chips-image-viewer-shell\"] [data-part=\"actions\"]",
+        "[data-scope=\"chips-image-viewer-shell\"] [data-part=\"close\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-inline",
+      "exportName": "ChipsInline",
+      "sourceFile": "primitive/ChipsInline.tsx",
+      "file": "inline.css",
+      "interfacePoints": {
+        "scope": "chips-inline",
+        "classSelectors": [
+          ".chips-inline"
+        ],
+        "parts": []
+      },
+      "requiredSelectors": [
+        ".chips-inline",
+        "[data-scope=\"chips-inline\"]"
+      ],
+      "minVariableRefs": 5
+    },
+    {
+      "name": "chips-input",
+      "exportName": "ChipsInput",
+      "sourceFile": "base-interactive/Input.tsx",
+      "file": "input.css",
+      "interfacePoints": {
+        "scope": "chips-input",
+        "classSelectors": [
+          ".chips-input"
+        ],
+        "parts": [
+          "control",
+          "error",
+          "helper",
+          "label",
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-input",
+        "[data-scope=\"chips-input\"][data-part=\"root\"]",
+        "[data-scope=\"chips-input\"] [data-part=\"control\"]",
+        "[data-scope=\"chips-input\"] [data-part=\"error\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-workbench-inspector",
+      "exportName": "ChipsInspector",
+      "sourceFile": "workbench/ChipsInspector.tsx",
+      "file": "workbench-inspector.css",
+      "interfacePoints": {
+        "scope": "chips-workbench-inspector",
+        "classSelectors": [
+          ".chips-workbench-inspector"
+        ],
+        "parts": [
+          "root",
+          "section",
+          "section-content",
+          "section-trigger"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-workbench-inspector",
+        "[data-scope=\"chips-workbench-inspector\"][data-part=\"root\"]",
+        "[data-scope=\"chips-workbench-inspector\"] [data-part=\"section\"]",
+        "[data-scope=\"chips-workbench-inspector\"] [data-part=\"section-content\"]"
+      ],
+      "minVariableRefs": 7
+    },
+    {
+      "name": "chips-loading-boundary",
+      "exportName": "ChipsLoadingBoundary",
+      "sourceFile": "system-ux/LoadingBoundary.tsx",
+      "file": "loading-boundary.css",
+      "interfacePoints": {
+        "scope": "chips-loading-boundary",
+        "classSelectors": [
+          ".chips-loading-boundary"
+        ],
+        "parts": [
+          "content",
+          "error",
+          "loading",
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-loading-boundary",
+        "[data-scope=\"chips-loading-boundary\"][data-part=\"root\"]",
+        "[data-scope=\"chips-loading-boundary\"] [data-part=\"content\"]",
+        "[data-scope=\"chips-loading-boundary\"] [data-part=\"error\"]",
+        "[data-scope=\"chips-loading-boundary\"][data-state=\"error\"]"
+      ],
+      "minVariableRefs": 7
+    },
+    {
+      "name": "chips-markdown-content",
+      "exportName": "ChipsMarkdownContent",
+      "sourceFile": "media-content/ChipsMarkdownContent.tsx",
+      "file": "markdown-content.css",
+      "interfacePoints": {
+        "scope": "chips-markdown-content",
+        "classSelectors": [
+          ".chips-markdown-content",
+          ".chips-markdown-content-retry"
+        ],
+        "parts": [
+          "blockquote",
+          "empty",
+          "fallback",
+          "list-item",
+          "ordered-list",
+          "paragraph",
+          "placeholder",
+          "retry",
+          "root",
+          "rule",
+          "unordered-list"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-markdown-content",
+        "[data-scope=\"chips-markdown-content\"][data-part=\"root\"]",
+        "[data-scope=\"chips-markdown-content\"] [data-part=\"blockquote\"]",
+        "[data-scope=\"chips-markdown-content\"] [data-part=\"empty\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-media-frame",
+      "exportName": "ChipsMediaFrame",
+      "sourceFile": "media-content/ChipsMediaFrame.tsx",
+      "file": "media-frame.css",
+      "interfacePoints": {
+        "scope": "chips-media-frame",
+        "classSelectors": [
+          ".chips-media-frame",
+          ".chips-media-frame-body",
+          ".chips-media-frame-footer",
+          ".chips-media-frame-header",
+          ".chips-media-frame-retry"
+        ],
+        "parts": [
+          "actions",
+          "body",
+          "description",
+          "empty",
+          "fallback",
+          "footer",
+          "header",
+          "heading",
+          "placeholder",
+          "retry",
+          "root",
+          "title"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-media-frame",
+        "[data-scope=\"chips-media-frame\"][data-part=\"root\"]",
+        "[data-scope=\"chips-media-frame\"] [data-part=\"actions\"]",
+        "[data-scope=\"chips-media-frame\"] [data-part=\"body\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-menu",
+      "exportName": "ChipsMenu",
+      "sourceFile": "base-interactive/Menu.tsx",
+      "file": "menu.css",
+      "interfacePoints": {
+        "scope": "chips-menu",
+        "classSelectors": [
+          ".chips-menu"
+        ],
+        "parts": [
+          "content",
+          "item",
+          "item-text",
+          "positioner",
+          "root",
+          "trigger"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-menu",
+        "[data-scope=\"chips-menu\"][data-part=\"root\"]",
+        "[data-scope=\"chips-menu\"] [data-part=\"content\"]",
+        "[data-scope=\"chips-menu\"] [data-part=\"item\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-notification",
+      "exportName": "ChipsNotification",
+      "sourceFile": "system-ux/Notification.tsx",
+      "file": "notification.css",
+      "interfacePoints": {
+        "scope": "chips-notification",
+        "classSelectors": [
+          ".chips-notification"
+        ],
+        "parts": [
+          "action",
+          "actions",
+          "dismiss",
+          "item",
+          "message",
+          "root",
+          "title"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-notification",
+        "[data-scope=\"chips-notification\"][data-part=\"root\"]",
+        "[data-scope=\"chips-notification\"] [data-part=\"action\"]",
+        "[data-scope=\"chips-notification\"] [data-part=\"actions\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-workbench-panel-header",
+      "exportName": "ChipsPanelHeader",
+      "sourceFile": "workbench/ChipsPanelHeader.tsx",
+      "file": "workbench-panel-header.css",
+      "interfacePoints": {
+        "scope": "chips-workbench-panel-header",
+        "classSelectors": [
+          ".chips-workbench-panel-header"
+        ],
+        "parts": [
+          "actions",
+          "back",
+          "content",
+          "leading",
+          "root",
+          "subtitle",
+          "title"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-workbench-panel-header",
+        "[data-scope=\"chips-workbench-panel-header\"][data-part=\"root\"]",
+        "[data-scope=\"chips-workbench-panel-header\"] [data-part=\"actions\"]",
+        "[data-scope=\"chips-workbench-panel-header\"] [data-part=\"back\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-popover",
+      "exportName": "ChipsPopover",
+      "sourceFile": "base-interactive/Popover.tsx",
+      "file": "popover.css",
+      "interfacePoints": {
+        "scope": "chips-popover",
+        "classSelectors": [
+          ".chips-popover"
+        ],
+        "parts": [
+          "content",
+          "root",
+          "trigger"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-popover",
+        "[data-scope=\"chips-popover\"][data-part=\"root\"]",
+        "[data-scope=\"chips-popover\"] [data-part=\"content\"]",
+        "[data-scope=\"chips-popover\"] [data-part=\"trigger\"]"
+      ],
+      "minVariableRefs": 6
+    },
+    {
+      "name": "chips-radio-group",
+      "exportName": "ChipsRadioGroup",
+      "sourceFile": "base-interactive/RadioGroup.tsx",
+      "file": "radio-group.css",
+      "interfacePoints": {
+        "scope": "chips-radio-group",
+        "classSelectors": [
+          ".chips-radio-group"
+        ],
+        "parts": [
+          "control",
+          "indicator",
+          "indicator-icon",
+          "item",
+          "label",
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-radio-group",
+        "[data-scope=\"chips-radio-group\"][data-part=\"root\"]",
+        "[data-scope=\"chips-radio-group\"] [data-part=\"control\"]",
+        "[data-scope=\"chips-radio-group\"] [data-part=\"indicator\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-scroll-area",
+      "exportName": "ChipsScrollArea",
+      "sourceFile": "primitive/ChipsScrollArea.tsx",
+      "file": "scroll-area.css",
+      "interfacePoints": {
+        "scope": "chips-scroll-area",
+        "classSelectors": [
+          ".chips-scroll-area"
+        ],
+        "parts": [
+          "viewport"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-scroll-area",
+        "[data-scope=\"chips-scroll-area\"]",
+        "[data-scope=\"chips-scroll-area\"] [data-part=\"viewport\"]"
+      ],
+      "minVariableRefs": 5
+    },
+    {
+      "name": "chips-select",
+      "exportName": "ChipsSelect",
+      "sourceFile": "base-interactive/Select.tsx",
+      "file": "select.css",
+      "interfacePoints": {
+        "scope": "chips-select",
+        "classSelectors": [
+          ".chips-select"
+        ],
+        "parts": [
+          "content",
+          "control",
+          "indicator",
+          "indicator-icon",
+          "item",
+          "item-indicator",
+          "item-indicator-icon",
+          "item-text",
+          "label",
+          "root",
+          "trigger",
+          "value"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-select",
+        "[data-scope=\"chips-select\"][data-part=\"root\"]",
+        "[data-scope=\"chips-select\"] [data-part=\"content\"]",
+        "[data-scope=\"chips-select\"] [data-part=\"control\"]"
+      ],
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-separator",
+      "exportName": "ChipsSeparator",
+      "sourceFile": "primitive/ChipsSeparator.tsx",
+      "file": "separator.css",
+      "interfacePoints": {
+        "scope": "chips-separator",
+        "classSelectors": [
+          ".chips-separator"
+        ],
+        "parts": []
+      },
+      "requiredSelectors": [
+        ".chips-separator",
+        "[data-scope=\"chips-separator\"]"
+      ],
+      "minVariableRefs": 5
+    },
+    {
+      "name": "chips-skeleton",
+      "exportName": "ChipsSkeleton",
+      "sourceFile": "system-ux/Skeleton.tsx",
+      "file": "skeleton.css",
+      "interfacePoints": {
+        "scope": "chips-skeleton",
+        "classSelectors": [
+          ".chips-skeleton"
+        ],
+        "parts": [
+          "item",
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-skeleton",
+        "[data-scope=\"chips-skeleton\"][data-part=\"root\"]",
+        "[data-scope=\"chips-skeleton\"] [data-part=\"item\"]"
+      ],
+      "minVariableRefs": 5
+    },
+    {
+      "name": "chips-spacer",
+      "exportName": "ChipsSpacer",
+      "sourceFile": "primitive/ChipsSpacer.tsx",
+      "file": "spacer.css",
+      "interfacePoints": {
+        "scope": "chips-spacer",
+        "classSelectors": [
+          ".chips-spacer"
+        ],
+        "parts": []
+      },
+      "requiredSelectors": [
+        ".chips-spacer",
+        "[data-scope=\"chips-spacer\"]"
+      ],
+      "minVariableRefs": 5
+    },
+    {
+      "name": "chips-workbench-split-pane",
+      "exportName": "ChipsSplitPane",
+      "sourceFile": "workbench/ChipsSplitPane.tsx",
+      "file": "workbench-split-pane.css",
+      "interfacePoints": {
+        "scope": "chips-workbench-split-pane",
+        "classSelectors": [
+          ".chips-workbench-split-pane"
+        ],
+        "parts": [
+          "divider",
+          "pane",
+          "root"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-workbench-split-pane",
+        "[data-scope=\"chips-workbench-split-pane\"][data-part=\"root\"]",
+        "[data-scope=\"chips-workbench-split-pane\"] [data-part=\"divider\"]",
+        "[data-scope=\"chips-workbench-split-pane\"] [data-part=\"pane\"]"
+      ],
+      "minVariableRefs": 6
+    },
+    {
+      "name": "chips-stack",
+      "exportName": "ChipsStack",
+      "sourceFile": "primitive/ChipsStack.tsx",
+      "file": "stack.css",
+      "interfacePoints": {
+        "scope": "chips-stack",
+        "classSelectors": [
+          ".chips-stack"
+        ],
+        "parts": []
+      },
+      "requiredSelectors": [
+        ".chips-stack",
+        "[data-scope=\"chips-stack\"]"
+      ],
+      "minVariableRefs": 5
+    },
+    {
+      "name": "chips-switch",
+      "exportName": "ChipsSwitch",
+      "sourceFile": "base-interactive/Switch.tsx",
       "file": "switch.css",
-      "baseSelector": ".chips-switch",
+      "interfacePoints": {
+        "scope": "chips-switch",
+        "classSelectors": [
+          ".chips-switch"
+        ],
+        "parts": [
+          "control",
+          "label",
+          "root",
+          "thumb"
+        ]
+      },
       "requiredSelectors": [
         ".chips-switch",
-        ".chips-switch[aria-checked=\"true\"] [data-part=\"control\"]",
-        ".chips-switch:focus-visible"
+        "[data-scope=\"chips-switch\"][data-part=\"root\"]",
+        "[data-scope=\"chips-switch\"] [data-part=\"control\"]",
+        "[data-scope=\"chips-switch\"] [data-part=\"label\"]"
       ],
-      "minVariableRefs": 8
+      "minVariableRefs": 7
     },
     {
-      "name": "tabs",
+      "name": "chips-tabs",
+      "exportName": "ChipsTabs",
+      "sourceFile": "base-interactive/Tabs.tsx",
       "file": "tabs.css",
-      "baseSelector": ".chips-tabs",
+      "interfacePoints": {
+        "scope": "chips-tabs",
+        "classSelectors": [
+          ".chips-tabs"
+        ],
+        "parts": [
+          "content",
+          "indicator",
+          "list",
+          "root",
+          "trigger"
+        ]
+      },
       "requiredSelectors": [
-        "[data-scope=\"tabs\"] [data-part=\"trigger\"]:hover",
-        "[data-scope=\"tabs\"] [data-part=\"trigger\"][aria-selected=\"true\"]",
-        "[data-scope=\"tabs\"] [data-part=\"content\"]"
+        ".chips-tabs",
+        "[data-scope=\"chips-tabs\"][data-part=\"root\"]",
+        "[data-scope=\"chips-tabs\"] [data-part=\"content\"]",
+        "[data-scope=\"chips-tabs\"] [data-part=\"indicator\"]"
       ],
       "minVariableRefs": 8
     },
     {
-      "name": "tag-input",
-      "file": "tag-input.css",
-      "baseSelector": ".chips-tag-input",
-      "requiredSelectors": [
-        ".chips-tag-input",
-        ".chips-tag-input:focus-within",
-        ".chips-tag-input__remove:hover"
-      ],
-      "minVariableRefs": 8
-    },
-    {
-      "name": "textarea",
+      "name": "chips-textarea",
+      "exportName": "ChipsTextarea",
+      "sourceFile": "data-form/ChipsTextarea.tsx",
       "file": "textarea.css",
-      "baseSelector": ".chips-textarea",
+      "interfacePoints": {
+        "scope": "chips-textarea",
+        "classSelectors": [
+          ".chips-textarea"
+        ],
+        "parts": [
+          "control"
+        ]
+      },
       "requiredSelectors": [
         ".chips-textarea",
-        ".chips-textarea:focus-visible",
-        "[data-scope=\"textarea\"] [data-part=\"control\"][aria-invalid=\"true\"]"
+        "[data-scope=\"chips-textarea\"]",
+        "[data-scope=\"chips-textarea\"] [data-part=\"control\"]"
       ],
-      "minVariableRefs": 10
+      "minVariableRefs": 5
     },
     {
-      "name": "toast",
+      "name": "chips-toast",
+      "exportName": "ChipsToast",
+      "sourceFile": "system-ux/Toast.tsx",
       "file": "toast.css",
-      "baseSelector": ".chips-toast",
+      "interfacePoints": {
+        "scope": "chips-toast",
+        "classSelectors": [
+          ".chips-toast"
+        ],
+        "parts": [
+          "action",
+          "dismiss",
+          "message",
+          "root",
+          "title"
+        ]
+      },
       "requiredSelectors": [
-        ".chips-toast--info",
-        ".chips-toast--success",
-        ".chips-toast--warning",
-        ".chips-toast--error"
+        ".chips-toast",
+        "[data-scope=\"chips-toast\"][data-part=\"root\"]",
+        "[data-scope=\"chips-toast\"] [data-part=\"action\"]",
+        "[data-scope=\"chips-toast\"] [data-part=\"dismiss\"]"
       ],
       "minVariableRefs": 8
     },
     {
-      "name": "tool-window",
-      "file": "tool-window.css",
-      "baseSelector": ".chips-tool-window",
+      "name": "chips-workbench-tool-window",
+      "exportName": "ChipsToolWindow",
+      "sourceFile": "workbench/ChipsToolWindow.tsx",
+      "file": "workbench-tool-window.css",
+      "interfacePoints": {
+        "scope": "chips-workbench-tool-window",
+        "classSelectors": [
+          ".chips-workbench-tool-window"
+        ],
+        "parts": [
+          "actions",
+          "body",
+          "close",
+          "header",
+          "pin",
+          "root",
+          "title"
+        ]
+      },
       "requiredSelectors": [
-        ".chips-tool-window",
-        ".chips-tool-window__header",
-        ".chips-tool-window__content"
+        ".chips-workbench-tool-window",
+        "[data-scope=\"chips-workbench-tool-window\"][data-part=\"root\"]",
+        "[data-scope=\"chips-workbench-tool-window\"] [data-part=\"actions\"]",
+        "[data-scope=\"chips-workbench-tool-window\"] [data-part=\"body\"]"
       ],
-      "minVariableRefs": 6
+      "minVariableRefs": 8
     },
     {
-      "name": "tooltip",
+      "name": "chips-tooltip",
+      "exportName": "ChipsTooltip",
+      "sourceFile": "base-interactive/Tooltip.tsx",
       "file": "tooltip.css",
-      "baseSelector": ".chips-tooltip",
+      "interfacePoints": {
+        "scope": "chips-tooltip",
+        "classSelectors": [
+          ".chips-tooltip"
+        ],
+        "parts": [
+          "content",
+          "root",
+          "trigger"
+        ]
+      },
       "requiredSelectors": [
         ".chips-tooltip",
-        ".chips-tooltip::after",
-        ".chips-tooltip--bottom::after"
+        "[data-scope=\"chips-tooltip\"][data-part=\"root\"]",
+        "[data-scope=\"chips-tooltip\"] [data-part=\"content\"]",
+        "[data-scope=\"chips-tooltip\"] [data-part=\"trigger\"]"
       ],
       "minVariableRefs": 6
     },
     {
-      "name": "zoom-slider",
-      "file": "zoom-slider.css",
-      "baseSelector": ".chips-zoom-slider",
+      "name": "chips-tree",
+      "exportName": "ChipsTree",
+      "sourceFile": "data-form/ChipsTree.tsx",
+      "file": "tree.css",
+      "interfacePoints": {
+        "scope": "chips-tree",
+        "classSelectors": [
+          ".chips-tree"
+        ],
+        "parts": [
+          "empty",
+          "item",
+          "label",
+          "root",
+          "spacer-bottom",
+          "spacer-top",
+          "toggle",
+          "toggle-indicator",
+          "viewport"
+        ]
+      },
       "requiredSelectors": [
-        ".chips-zoom-slider",
-        ".chips-zoom-slider__button:hover",
-        ".chips-zoom-slider__value"
+        ".chips-tree",
+        "[data-scope=\"chips-tree\"][data-part=\"root\"]",
+        "[data-scope=\"chips-tree\"] [data-part=\"empty\"]",
+        "[data-scope=\"chips-tree\"] [data-part=\"item\"]"
       ],
-      "minVariableRefs": 6
+      "minVariableRefs": 8
+    },
+    {
+      "name": "chips-view",
+      "exportName": "ChipsView",
+      "sourceFile": "primitive/ChipsView.tsx",
+      "file": "view.css",
+      "interfacePoints": {
+        "scope": "chips-view",
+        "classSelectors": [
+          ".chips-view"
+        ],
+        "parts": []
+      },
+      "requiredSelectors": [
+        ".chips-view",
+        "[data-scope=\"chips-view\"]"
+      ],
+      "minVariableRefs": 5
+    },
+    {
+      "name": "chips-virtual-list",
+      "exportName": "ChipsVirtualList",
+      "sourceFile": "data-form/ChipsVirtualList.tsx",
+      "file": "virtual-list.css",
+      "interfacePoints": {
+        "scope": "chips-virtual-list",
+        "classSelectors": [
+          ".chips-virtual-list"
+        ],
+        "parts": [
+          "empty",
+          "item",
+          "root",
+          "spacer-bottom",
+          "spacer-top",
+          "viewport"
+        ]
+      },
+      "requiredSelectors": [
+        ".chips-virtual-list",
+        "[data-scope=\"chips-virtual-list\"][data-part=\"root\"]",
+        "[data-scope=\"chips-virtual-list\"] [data-part=\"empty\"]",
+        "[data-scope=\"chips-virtual-list\"] [data-part=\"item\"]"
+      ],
+      "minVariableRefs": 8
     }
   ]
 }

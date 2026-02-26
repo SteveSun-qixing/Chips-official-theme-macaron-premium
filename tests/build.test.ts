@@ -1,27 +1,35 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, beforeAll } from 'vitest';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { execSync } from 'child_process';
 import { readThemeContract } from './theme-contract.utils';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-describe('Theme Build Outputs', () => {
+describe('Build Outputs', () => {
+  const distRoot = path.join(__dirname, '..', 'dist');
   const contract = readThemeContract();
 
-  it('contains required dist outputs', () => {
-    expect(fs.existsSync(path.join(__dirname, '..', 'dist', 'theme.css'))).toBe(true);
-    expect(fs.existsSync(path.join(__dirname, '..', 'dist', 'tokens', 'global.css'))).toBe(true);
-    expect(fs.existsSync(path.join(__dirname, '..', 'dist', 'icons', 'icons.css'))).toBe(true);
-    expect(fs.existsSync(path.join(__dirname, '..', 'dist', 'animations', 'transitions.css'))).toBe(true);
-    expect(fs.existsSync(path.join(__dirname, '..', 'dist', 'animations', 'keyframes.css'))).toBe(true);
+  beforeAll(() => {
+    if (!fs.existsSync(path.join(distRoot, 'theme.css'))) {
+      execSync('npm run build', { stdio: 'inherit' });
+    }
   });
 
-  it('keeps dist/components aligned with 24-component contract', () => {
-    const distComponentsDir = path.join(__dirname, '..', 'dist', 'components');
-    const distComponents = fs.readdirSync(distComponentsDir).filter((file) => file.endsWith('.css')).sort();
+  it('contains required dist entry outputs', () => {
+    expect(fs.existsSync(path.join(distRoot, 'theme.css'))).toBe(true);
+    expect(fs.existsSync(path.join(distRoot, 'tokens', 'global.css'))).toBe(true);
+    expect(fs.existsSync(path.join(distRoot, 'icons', 'icons.css'))).toBe(true);
+    expect(fs.existsSync(path.join(distRoot, 'animations', 'transitions.css'))).toBe(true);
+    expect(fs.existsSync(path.join(distRoot, 'animations', 'keyframes.css'))).toBe(true);
+  });
+
+  it('keeps dist/components aligned with contract', () => {
+    const distComponentsDir = path.join(distRoot, 'components');
+    const actual = fs.readdirSync(distComponentsDir).filter((file) => file.endsWith('.css')).sort();
     const expected = contract.components.map((component) => component.file).sort();
-    expect(distComponents).toEqual(expected);
+    expect(actual).toEqual(expected);
   });
 });

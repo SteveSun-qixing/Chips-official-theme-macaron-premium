@@ -1,76 +1,158 @@
+/* Stage04 task04: generated and curated to align with component-library theme contract. */
+
 .chips-select,
-[data-scope="select"][data-part="root"] {
-  display: grid;
-  gap: var(--chips-select-gap, var(--chips-space-2));
-  width: 100%;
-}
-
-.chips-select__label,
-[data-scope="select"] [data-part="label"] {
-  font-size: var(--chips-select-label-font-size, var(--chips-font-size-sm));
-  color: var(--chips-select-label-color, var(--chips-color-text-secondary));
-}
-
-.chips-select__trigger,
-[data-scope="select"] [data-part="trigger"] {
-  width: 100%;
-  min-height: var(--chips-select-height, 42px);
-  padding: 0 var(--chips-select-padding-x, var(--chips-space-3));
-  border-radius: var(--chips-select-border-radius, var(--chips-radius-md));
-  border: var(--chips-select-border-width, 1px) solid var(--chips-select-border-color, var(--chips-color-border));
-  background: var(--chips-select-bg, #ffffff);
-  color: var(--chips-select-text, var(--chips-color-text));
-  box-shadow: var(--chips-select-shadow, inset 0 1px 0 rgba(255, 255, 255, 0.04));
-  backdrop-filter: saturate(132%) blur(var(--chips-control-blur, 0px));
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+[data-scope="chips-select"][data-part="root"] {
+  min-height: var(--chips-layout-control-height-md, 40px);
+  padding: var(--chips-layout-space-3, 12px) var(--chips-layout-space-4, 16px);
+  border: var(--chips-layout-border-width-1, 1px) solid var(--chips-sys-color-border-default, #c2ccd8);
+  border-radius: var(--chips-layout-radius-md, 12px);
+  background: var(--chips-sys-color-surface, #ffffff);
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  box-shadow: var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06));
+  font-family: var(--chips-sys-font-family-ui, "Roboto Flex", "Noto Sans SC", system-ui, sans-serif);
+  font-size: var(--chips-sys-font-size-md, 16px);
+  font-weight: var(--chips-sys-font-weight-medium, 500);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
   transition:
-    background var(--chips-motion-duration-fast) var(--chips-motion-easing-default),
-    border-color var(--chips-motion-duration-fast) var(--chips-motion-easing-default),
-    box-shadow var(--chips-motion-duration-fast) var(--chips-motion-easing-default);
+    background-color var(--chips-motion-duration-fast, 140ms) var(--chips-motion-easing-standard, cubic-bezier(0.2, 0, 0, 1)),
+    border-color var(--chips-motion-duration-fast, 140ms) var(--chips-motion-easing-standard, cubic-bezier(0.2, 0, 0, 1)),
+    box-shadow var(--chips-motion-duration-fast, 140ms) var(--chips-motion-easing-standard, cubic-bezier(0.2, 0, 0, 1));
 }
 
-.chips-select__trigger:focus-visible,
-[data-scope="select"] [data-part="trigger"]:focus-visible {
+.chips-select,
+[data-scope="chips-select"][data-part="root"]:hover {
+  background: var(--chips-sys-color-surface-muted, #f8f9fb);
+  border-color: var(--chips-sys-color-border-strong, #97a4b5);
+  box-shadow: var(--chips-comp-elevation-md, 0 10px 30px rgba(15, 23, 42, 0.08));
+}
+
+.chips-select,
+[data-scope="chips-select"][data-part="root"]:active {
+  background: var(--chips-sys-color-state-active, rgba(95, 115, 143, 0.14));
+  transform: translateY(1px);
+}
+
+.chips-select,
+[data-scope="chips-select"][data-part="root"]:focus-visible {
   outline: none;
-  border-color: var(--chips-select-border-color-focus, var(--chips-color-focus-ring));
-  box-shadow: var(--chips-select-shadow-focus, 0 0 0 3px rgba(59, 130, 246, 0.14));
+  border-color: var(--chips-sys-color-border-focus, #5f738f);
+  box-shadow:
+    0 0 0 var(--chips-layout-border-width-3, 3px) var(--chips-sys-color-state-focus, rgba(95, 115, 143, 0.2)),
+    var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06));
 }
 
-.chips-select__panel,
-[data-scope="select"] [data-part="content"] {
-  margin-top: var(--chips-select-panel-offset, var(--chips-space-1));
-  border-radius: var(--chips-select-panel-radius, var(--chips-radius-md));
-  border: 1px solid var(--chips-select-panel-border-color, var(--chips-color-border));
-  background: var(--chips-select-dropdown-bg, #ffffff);
-  box-shadow: var(--chips-select-dropdown-shadow, var(--chips-shadow-lg));
-  backdrop-filter: saturate(138%) blur(var(--chips-control-blur, 0px));
-  max-height: var(--chips-select-panel-max-height, 260px);
-  overflow: auto;
+.chips-select:disabled,
+[data-scope="chips-select"][data-part="root"]:disabled,
+.chips-select[data-disabled="true"],
+[data-scope="chips-select"][data-part="root"][data-disabled="true"],
+.chips-select[aria-disabled="true"],
+[data-scope="chips-select"][data-part="root"][aria-disabled="true"] {
+  opacity: var(--chips-comp-opacity-disabled, 0.56);
+  cursor: not-allowed;
+  box-shadow: none;
+  background: var(--chips-sys-color-state-disabled, #eef1f5);
 }
 
-.chips-select__option,
-[data-scope="select"] [data-part="item"] {
-  padding: var(--chips-select-option-padding, var(--chips-space-2) var(--chips-space-3));
-  color: var(--chips-select-option-color, var(--chips-color-text));
-  border-radius: var(--chips-select-option-radius, var(--chips-radius-sm));
-  transition: background var(--chips-motion-duration-fast) var(--chips-motion-easing-default);
+[data-scope="chips-select"] [data-part="content"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
 }
 
-.chips-select__option:hover,
-[data-scope="select"] [data-part="item"]:hover {
-  background: var(--chips-select-option-bg-hover, var(--chips-palette-neutral-100));
+[data-scope="chips-select"] [data-part="control"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
 }
 
-.chips-select__option[data-state="checked"],
-[data-scope="select"] [data-part="item"][data-state="checked"] {
-  background: var(--chips-select-option-bg-selected, rgba(59, 130, 246, 0.14));
+[data-scope="chips-select"] [data-part="indicator"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
 }
 
-.chips-select--disabled,
-[data-scope="select"][data-disabled],
-[data-scope="select"][aria-disabled="true"] {
-  opacity: var(--chips-select-disabled-opacity, 0.56);
-  pointer-events: none;
+[data-scope="chips-select"] [data-part="indicator-icon"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+[data-scope="chips-select"] [data-part="item"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+[data-scope="chips-select"] [data-part="item-indicator"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+[data-scope="chips-select"] [data-part="item-indicator-icon"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+[data-scope="chips-select"] [data-part="item-text"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+[data-scope="chips-select"] [data-part="label"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+[data-scope="chips-select"][data-part="root"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+[data-scope="chips-select"] [data-part="trigger"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+[data-scope="chips-select"] [data-part="value"] {
+  color: var(--chips-sys-color-text-primary, #222c3c);
+  font-size: var(--chips-sys-font-size-sm, 14px);
+  line-height: var(--chips-sys-font-line-height-normal, 1.5);
+}
+
+.chips-select {
+  border-color: var(--chips-comp-select-border, var(--chips-sys-color-border-default, #c2ccd8));
+  background: var(--chips-comp-select-surface, var(--chips-sys-color-surface, #ffffff));
+  color: var(--chips-comp-select-text, var(--chips-sys-color-text-primary, #222c3c));
+  border-radius: var(--chips-comp-select-radius, var(--chips-layout-radius-md, 12px));
+  box-shadow: var(--chips-comp-select-elevation, var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06)));
+}
+
+[data-scope="chips-select"][data-part="root"] {
+  border-color: var(--chips-comp-select-border, var(--chips-sys-color-border-default, #c2ccd8));
+  background: var(--chips-comp-select-surface, var(--chips-sys-color-surface, #ffffff));
+  color: var(--chips-comp-select-text, var(--chips-sys-color-text-primary, #222c3c));
+  border-radius: var(--chips-comp-select-radius, var(--chips-layout-radius-md, 12px));
+  box-shadow: var(--chips-comp-select-elevation, var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06)));
+}
+
+[data-scope="chips-select"] [data-part="content"] {
+  border-color: var(--chips-comp-select-border, var(--chips-sys-color-border-default, #c2ccd8));
+  background: var(--chips-comp-select-surface, var(--chips-sys-color-surface, #ffffff));
+  color: var(--chips-comp-select-text, var(--chips-sys-color-text-primary, #222c3c));
+  border-radius: var(--chips-comp-select-radius, var(--chips-layout-radius-md, 12px));
+  box-shadow: var(--chips-comp-select-elevation, var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06)));
+}
+
+[data-scope="chips-select"] [data-part="control"] {
+  border-color: var(--chips-comp-select-border, var(--chips-sys-color-border-default, #c2ccd8));
+  background: var(--chips-comp-select-surface, var(--chips-sys-color-surface, #ffffff));
+  color: var(--chips-comp-select-text, var(--chips-sys-color-text-primary, #222c3c));
+  border-radius: var(--chips-comp-select-radius, var(--chips-layout-radius-md, 12px));
+  box-shadow: var(--chips-comp-select-elevation, var(--chips-comp-elevation-sm, 0 1px 2px rgba(15, 23, 42, 0.06)));
 }

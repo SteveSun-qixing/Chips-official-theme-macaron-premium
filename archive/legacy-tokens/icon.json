@@ -1,0 +1,26 @@
+{
+  "chips": {
+    "icon": {
+      "fill": {
+        "value": "0",
+        "type": "other"
+      },
+      "weight": {
+        "value": "400",
+        "type": "other"
+      },
+      "grade": {
+        "value": "0",
+        "type": "other"
+      },
+      "opticalSize": {
+        "value": "24",
+        "type": "other"
+      },
+      "size": {
+        "value": "1em",
+        "type": "other"
+      }
+    }
+  }
+}
